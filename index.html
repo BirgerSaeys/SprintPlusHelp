@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Sprint-wegwijzer</title>
-<meta name="claude:search" content="Een wegwijzer voor leerkrachten die SprintPlus.online in hun lessen en toetsen gebruiken. Bovenaan staan blauwe richtingborden met taken, zoals een tekst laten voorlezen of een toets klaarzetten. Elke taak opent korte stappen met links naar de juiste pagina van de handleiding en naar het passende instructiefilmpje. Het lijkt op een bewegwijzeringsbord of een snelstartgids.">
+<meta name="claude:search" content="Een wegwijzer voor leerkrachten die SprintPlus.online in hun lessen en toetsen gebruiken. Bovenaan staan richtingborden met taken, zoals een tekst laten voorlezen of een toets klaarzetten. Elke taak opent korte stappen met links naar de juiste pagina van de handleiding en naar het passende instructiefilmpje. Het lijkt op een bewegwijzeringsbord of een snelstartgids.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday werkhulp voor collega's, rustig en duidelijk
-   IDEA een wegwijzer in de huisstijl van Site-A / Adite: wit, petrol balk, mint voet, logo-bolletjes
+   IDEA een wegwijzer in de huisstijl van Site-A / Adite: officieel logo, wit, petrol balk, mint voet
    PICTURE zeven witte richtingborden met petrol rand, het eerste geel als vertrekpunt
    COLOUR altijd licht (ook in donkere modus), wit, marine #172f50 tekst, petrol #289aaf, mint #6ec2b7, lichtmint #cce7e1, geel en rood als accent
    TYPE Saira Semi Condensed in hoofdletters (zoals Aldo op site-a.be) + Barlow (zoals DIN 2014)
@@ -30,8 +30,9 @@ h1,h2,.plate b{font-family:"Saira Semi Condensed",Barlow,sans-serif;text-transfo
 <body>
 
 <style>
-.head{display:flex;align-items:center;gap:16px;padding-block:28px 22px}
-.mark{flex:none;width:64px;height:64px}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:14px 16px;padding-block:28px 22px}
+.sep{width:2px;align-self:stretch;background:var(--line)}
+
 .head h1{margin:0;font-size:clamp(34px,5vw,52px);line-height:1;font-weight:600;color:var(--ink)}
 .head span{display:block;margin-top:4px;font-family:"Saira Semi Condensed",sans-serif;text-transform:uppercase;font-weight:500;font-size:clamp(15px,2vw,19px);color:var(--teal);letter-spacing:.02em}
 .bar{background:var(--teal);color:#fff;padding:14px max(5vw,16px)}
@@ -52,22 +53,23 @@ h1,h2,.plate b{font-family:"Saira Semi Condensed",Barlow,sans-serif;text-transfo
 .plate.sos{border-color:var(--red)}
 .plate.sos svg{color:var(--red)}
 .note{margin:18px 0 0;font-size:14px;color:var(--soft)}
-@media(max-width:520px){.mark{width:48px;height:48px}}
+@media(max-width:520px){.head .logo{height:50px!important;width:39px!important}}
 </style>
 <header>
 <div class="wrap head" style="padding-inline:max(5vw,16px);max-width:none">
-<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 52V12a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H20L8 52z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" style="color:var(--ink)"/><circle cx="17" cy="47" r="3.6" fill="#289aaf"/><circle cx="25.5" cy="44.5" r="3.6" fill="#6ec2b7"/><circle cx="34" cy="42" r="3.6" fill="#289aaf"/><circle cx="44" cy="20" r="3" fill="#e52632"/><circle cx="37" cy="27" r="3" fill="#e7ad27"/></svg>
+<svg class="logo" role="img" aria-label="Logo Site-A" viewBox="64 176 164 208" style="height: 64px; width: 50px; display: block; flex: none" xmlns="http://www.w3.org/2000/svg"><path fill="#192F50" d="M71.91,378.21l-2.39-6.78l119.62-42.28c0.1-0.04,24.99-10.39,24.99-32.6v-105H100.52 c-0.96,0-23.79,0.41-23.79,23.79v106.2h-7.19v-106.2c0-24.51,20.26-30.98,30.98-30.98h120.8v112.19 c0,27.1-28.43,38.84-29.64,39.33L71.91,378.21z"></path><path fill="#192F50" d="M80.73,366.9c6.2,0,11.22-5.02,11.22-11.22s-5.02-11.22-11.22-11.22c-6.2,0-11.22,5.02-11.22,11.22 S74.54,366.9,80.73,366.9"></path><path fill="#6FC3B8" d="M109.38,356.72c6.2,0,11.22-5.02,11.22-11.22s-5.02-11.22-11.22-11.22c-6.2,0-11.22,5.02-11.22,11.22 S103.18,356.72,109.38,356.72"></path><path fill="#339AAF" d="M138.02,346.61c6.2,0,11.22-5.02,11.22-11.22s-5.02-11.22-11.22-11.22c-6.2,0-11.22,5.02-11.22,11.22 S131.83,346.61,138.02,346.61"></path></svg>
 <div><h1>Sprint-wegwijzer</h1><span>Site-A · ondersteuning SprintPlus.online</span></div>
 </div>
 <div class="bar"><p>Wat wil je doen met SprintPlus.online?</p></div>
 <div class="band top"><div class="wrap">
 <p class="intro">Kies een bord. Per taak vind je de kernstappen, de juiste pagina in de handleiding en een filmpje.</p>
 <nav class="board" id="overzicht" aria-label="Taken">
-<a class="plate first" href="#voorlezen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><em>Begin hier</em><div><b>Een tekst laten voorlezen</b><span>Lukt in twee minuten</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="plate first" href="#leerlingen"><em>Begin hier</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4h5M16 8h5M16 12h5"/></svg><div><b>Welke leerlingen gebruiken Sprint?</b><span>Lijst in het leerlingvolgsysteem</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="plate" href="#voorlezen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><div><b>Een tekst laten voorlezen</b><span>Eerste succes in twee minuten</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="plate" href="#leerstof"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 15l2 2 4-4"/></svg><div><b>Leerstof klaarzetten</b><span>Cursus of werkblad voor de leerling</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="plate" href="#schrijfhulp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><div><b>De schrijfhulp tonen</b><span>Spelling, woordvoorspeller, homofonen</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="plate" href="#studeerhulp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg><div><b>De studeerhulp gebruiken</b><span>Markeren, samenvatten, woordenboek</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="plate" href="#toets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h4"/></svg><div><b>Een toets klaarzetten</b><span>SprintPlus Examen Modus en code</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="plate" href="#toets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h4"/></svg><div><b>Een toets klaarzetten en opvolgen</b><span>Examen Modus, code en logboek</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="plate" href="#opstarten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 11l2 2 4-4"/></svg><div><b>Een leerling helpen opstarten</b><span>Aanmelden, bestanden, toets starten</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="plate sos" href="#hulp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M14.8 9.2l3.6-3.6M5.6 18.4l3.6-3.6"/></svg><div><b>Het lukt niet</b><span>Wie contacteer ik?</span></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </nav>
@@ -80,7 +82,7 @@ h1,h2,.plate b{font-family:"Saira Semi Condensed",Barlow,sans-serif;text-transfo
 .task{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:8px 32px;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:4px;padding:22px clamp(16px,3vw,28px)}
 .task h2{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:0;font-size:26px;line-height:1.15;font-weight:600}
 .task h2 i{flex:none;width:12px;height:30px;border-radius:3px;background:var(--teal)}
-#voorlezen h2 i{background:var(--yel)}
+#leerlingen h2 i{background:var(--yel)}
 .when{grid-column:1/-1;margin:0 0 6px;color:var(--soft)}
 ol{margin:0;padding:0;list-style:none;counter-reset:s}
 ol li{counter-increment:s;position:relative;padding:8px 0 8px 44px;border-top:1px solid var(--line)}
@@ -110,6 +112,22 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 </style>
 <main class="band"><div class="wrap tasks">
 
+<section class="task" id="leerlingen">
+<h2><i></i>Welke leerlingen gebruiken Sprint?</h2>
+<p class="when">Je wilt weten voor welke leerlingen in je klassen je leerstof of toetsen klaarzet in SprintPlus.</p>
+<ol>
+<li>Open het <b>leerlingvolgsysteem</b> via het hoofdmenu van Smartschool.</li>
+<li>Klik rechts van de zoekbalk op het zwarte pijltje <b>▼</b>.</li>
+<li>Kies onder <b>Gedeelde zoekopdrachten</b> de zoekopdracht <b>Sprint</b>.</li>
+<li>Klik opnieuw op de zoekopdracht. De lijst met leerlingen verschijnt.</li>
+</ol>
+<div class="side">
+<a class="btn" href="https://site-a.smartschool.be/intradesk/wopi/view/6919/95439b1c-cd49-4db8-9697-de7e7c6ef4e7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Bekijk de instructiefiche<small>Intradesk, aanmelden op Smartschool nodig</small></span></a>
+<p class="tip">Met het Excel-icoontje download je de lijst. Ga discreet om met deze gegevens.</p>
+</div>
+<div class="foot"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a><p class="stuck">Lukt het niet? <a href="#hulp">Zo vind je hulp</a>.</p></div>
+</section>
+
 <section class="task" id="voorlezen">
 <h2><i></i>Een tekst laten voorlezen</h2>
 <p class="when">Een leerling wil een tekst, opdracht of cursus laten voorlezen.</p>
@@ -121,8 +139,8 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li>Te snel of te traag? Kies stem en snelheid via <b>Menu › Instellingen › Spraak</b>.</li>
 </ol>
 <div class="side">
-<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=22"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 21–26</small></span></a>
-<a class="btn" href="https://www.youtube.com/watch?v=GBPTDzwrBSs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Voorlezen en leeshulp · 7 min</small></span></a>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=22" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 21–26</small></span></a>
+<a class="btn" href="https://www.youtube.com/watch?v=GBPTDzwrBSs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Voorlezen en leeshulp · 7 min</small></span></a>
 <p class="tip">Laat de leerling met <b>Kaderlezen</b> (<kbd>K</kbd>) een kader rond één stuk tekst trekken.</p>
 </div>
 <div class="foot"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a><p class="stuck">Lukt het niet? <a href="#hulp">Zo vind je hulp</a>.</p></div>
@@ -139,8 +157,8 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li>Klopt de leesvolgorde niet, bijvoorbeeld bij kolommen? Gebruik het tabblad <b>Leesklaar maken</b>.</li>
 </ol>
 <div class="side">
-<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=13"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 13–14, 56–59</small></span></a>
-<a class="btn" href="https://www.youtube.com/watch?v=mkQpWkkJD9w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Scannen en leesklaar maken · 8 min</small></span></a>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=13" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 13–14, 56–59</small></span></a>
+<a class="btn" href="https://www.youtube.com/watch?v=mkQpWkkJD9w" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Scannen en leesklaar maken · 8 min</small></span></a>
 <p class="tip">Een leesklaar bestand kun je downloaden en bij zo veel leerlingen uploaden als nodig.</p>
 </div>
 <div class="foot"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a><p class="stuck">Lukt het niet? <a href="#hulp">Zo vind je hulp</a>.</p></div>
@@ -156,9 +174,9 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li>Twijfel tussen woorden die hetzelfde klinken? Zet de <b>homofonentool</b> aan en rechtsklik op het blauw onderlijnde woord.</li>
 </ol>
 <div class="side">
-<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=36"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 28, 36–41</small></span></a>
-<a class="btn" href="https://www.youtube.com/watch?v=PgHNsWjHX3w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Schrijfhulp · 8 min</small></span></a>
-<p class="tip">Bij een toets kies je zelf welke hulp de leerling mag gebruiken. Zie <a href="#toets">Een toets klaarzetten</a>.</p>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=36" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 28, 36–41</small></span></a>
+<a class="btn" href="https://www.youtube.com/watch?v=PgHNsWjHX3w" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Schrijfhulp · 8 min</small></span></a>
+<p class="tip">Bij een toets kies je zelf welke hulp de leerling mag gebruiken. Zie <a href="#toets">Een toets klaarzetten en opvolgen</a>.</p>
 </div>
 <div class="foot"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a><p class="stuck">Lukt het niet? <a href="#hulp">Zo vind je hulp</a>.</p></div>
 </section>
@@ -173,18 +191,20 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li><b>Grammatica</b>: zoek de vervoeging van een werkwoord op, ook in het Frans, Engels en Duits.</li>
 </ol>
 <div class="side">
-<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=43"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 43–49</small></span></a>
-<a class="btn" href="https://www.youtube.com/watch?v=IIiOnyokcmM"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Studeren · 6,5 min</small></span></a>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=43" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 43–49</small></span></a>
+<a class="btn" href="https://www.youtube.com/watch?v=IIiOnyokcmM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Studeren · 6,5 min</small></span></a>
 <p class="tip">Met een <b>mp3-opname</b> zet de leerling een geselecteerde tekst om naar een audiobestand om later te beluisteren.</p>
 </div>
 <div class="foot"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a><p class="stuck">Lukt het niet? <a href="#hulp">Zo vind je hulp</a>.</p></div>
 </section>
 
 <section class="task" id="toets">
-<h2><i></i>Een toets klaarzetten</h2>
+<h2><i></i>Een toets klaarzetten en opvolgen</h2>
 <p class="when">Je neemt een toets af bij leerlingen die met SprintPlus werken, via de SprintPlus Examen Modus.</p>
+<div class="sit">
+<h3>Een toets klaarzetten</h3>
 <ol>
-<li>Surf naar sem.sprintplus.online en meld je aan met je Sprint-account. Geen account? Maak een helpdeskticket bij de IT-dienst.</li>
+<li>Surf naar sem.sprintplus.online en meld je aan met je Sprint-account. Geen account? Maak een <a href="https://help.adite.be/custom/openticket.php" target="_blank" rel="noopener">helpdeskticket</a> bij de IT-dienst.</li>
 <li>De eerste keer koppel je je OneDrive (Adite-schoolaccount). Daar komen de ingediende toetsen terecht.</li>
 <li>Kies <b>Examen klaarzetten</b>, geef de toets een naam en upload ze als pdf. Pdf is verplicht.</li>
 <li>Stel datum en starttijd in op de start van de toets en neem de eindtijd ruim. Vink enkel <b>SprintPlus.online</b> aan.</li>
@@ -192,9 +212,23 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li>Je krijgt een code. Bij een toets geef je die in de klas; bij examens bezorg je hem aan de leerlingbegeleiding.</li>
 </ol>
 <div class="side">
-<a class="btn" href="https://url.jabbla.com/SprintPlus_handleiding_SEM#page=4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Handleiding SEM, p. 4–13</small></span></a>
-<a class="btn school" href="https://youtu.be/RE-8sLpfaPU"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje van de school<small>Een toets klaarzetten in de SprintPlus Examen Modus · 7 min</small></span></a>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_handleiding_SEM#page=4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Handleiding SEM, p. 4–13</small></span></a>
+<a class="btn school" href="https://youtu.be/RE-8sLpfaPU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje van de school<small>Een toets klaarzetten in de SprintPlus Examen Modus · 7 min</small></span></a>
 <p class="tip">Sla eenmalig <b>standaardinstellingen</b> op, bijvoorbeeld per vak. Een andere leerling met andere functies? <b>Dupliceer</b> de toets en pas enkel de functies aan.</p>
+</div>
+</div>
+<div class="sit">
+<h3>Na de toets: ingediende toetsen en logboek</h3>
+<ol>
+<li>Surf naar sem.sprintplus.online. In het overzicht staan al je toetsen.</li>
+<li>Klik op de toets. Je ziet welke leerlingen gestart zijn en wie heeft ingediend.</li>
+<li>Klik op de naam van een leerling om het <b>logboek</b> te bekijken. Een vraagteken bij de naam wijst op een oranje log, een uitroepteken op een rode log.</li>
+<li>De ingediende toetsen staan in de map op je OneDrive. Met <b>Downloaden</b> ga je ernaartoe.</li>
+</ol>
+<div class="side">
+<a class="btn" href="https://url.jabbla.com/SprintPlus_handleiding_SEM#page=17" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Wat betekent elke log?<small>Handleiding SEM, p. 17–24</small></span></a>
+<p class="tip">Niet elke log is verdacht. Een pop-up wegklikken of het volume aanpassen geeft ook een log. Staat <b>tekst gekopieerd</b> net voor <b>tekst geplakt</b> met dezelfde inhoud, dan komt de tekst uit SprintPlus zelf.</p>
+</div>
 </div>
 <div class="foot"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a><p class="stuck">Lukt het niet? <a href="#hulp">Zo vind je hulp</a>.</p></div>
 </section>
@@ -210,8 +244,8 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li>Geen bestanden te zien? Verbind de Drive van de leerling via <b>Nieuwe connectie</b>.</li>
 </ol>
 <div class="side">
-<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 7–12</small></span></a>
-<a class="btn" href="https://www.youtube.com/watch?v=g8BKzVDFQOA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Aanmelden en bestandsomgeving · 6,5 min</small></span></a>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_snelstarters#page=7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Lees de stappen<small>Snelstarters, p. 7–12</small></span></a>
+<a class="btn" href="https://www.youtube.com/watch?v=g8BKzVDFQOA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje<small>SprintPlus, Aanmelden en bestandsomgeving · 6,5 min</small></span></a>
 <p class="tip">De inloggegevens van de leerling staan op het etiket op de laptop.</p>
 </div>
 </div>
@@ -224,8 +258,8 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <li>Klaar? <b>Indienen</b>, vink <b>Ja, ik wil het examen indienen</b> aan en bevestig.</li>
 </ol>
 <div class="side">
-<a class="btn school" href="https://youtu.be/2-SGyMQ05wA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje van de school<small>Een toets starten in de Safe Exam Browser en indienen · 3,5 min</small></span></a>
-<a class="btn" href="https://url.jabbla.com/SprintPlus_handleiding_SEM#page=14"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Toets starten als leerling<small>Handleiding SEM, p. 14–15</small></span></a>
+<a class="btn school" href="https://youtu.be/2-SGyMQ05wA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span>Bekijk het filmpje van de school<small>Een toets starten in de Safe Exam Browser en indienen · 3,5 min</small></span></a>
+<a class="btn" href="https://url.jabbla.com/SprintPlus_handleiding_SEM#page=14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg><span>Toets starten als leerling<small>Handleiding SEM, p. 14–15</small></span></a>
 <p class="tip">Controleer of de leerling heeft ingediend voor hij vertrekt: tijdens de toets is SprintPlus groen, na het indienen blauw.</p>
 </div>
 </div>
@@ -235,7 +269,7 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <style>
 .help{background:var(--pale);border-top:4px solid var(--red);border-radius:4px;padding:22px clamp(16px,3vw,28px)}
 .help h2{margin:0 0 14px;font-size:26px;font-weight:600;line-height:1.15}
-.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
 .who div{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:14px 16px}
 .who b{display:block;font-size:18px;font-family:"Saira Semi Condensed",sans-serif;text-transform:uppercase;font-weight:600}
 .who p{margin:4px 0 0;font-size:15px;color:var(--soft)}
@@ -243,9 +277,8 @@ kbd{font:inherit;font-weight:600;background:var(--pale);border-radius:4px;paddin
 <section class="help" id="hulp">
 <h2>Het lukt niet: wie contacteer je?</h2>
 <div class="who">
-<div><b>IT-dienst</b><p>Technisch probleem: geen account, laptop, Safe Exam Browser. Maak een helpdeskticket.</p></div>
+<div><b>IT-dienst</b><p>Technisch probleem: geen account, laptop, Safe Exam Browser.</p><a class="btn" style="margin-top:10px" href="https://help.adite.be/custom/openticket.php" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><path d="M14 5v14" stroke-dasharray="2 2"/></svg><span>Maak een helpdeskticket<small>help.adite.be</small></span></a></div>
 <div><b>Leerondersteuning</b><p>Vraag over een leerling of over zijn ondersteunende maatregelen. Stuur een Smartschoolbericht.</p></div>
-<div><b>SprintPlus zelf</b><p>Werkt SprintPlus bij niemand? Bekijk de status op status.sprintplus.online.</p></div>
 </div>
 <div class="foot" style="border-color:color-mix(in srgb,var(--ink) 15%,transparent)"><a class="back" href="#overzicht"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Terug naar het overzicht</a></div>
 </section>
@@ -258,7 +291,7 @@ footer{background:var(--mint);color:var(--navy);font-size:15px}
 footer p{margin:0 0 6px}
 </style>
 <footer class="band"><div class="wrap">
-<p>Gebaseerd op de handleidingen van SprintPlus: <a href="https://sprintplus.be/resources/snelstarters-sprintplus-4-en-sprintplus-online/">Snelstarters SprintPlus 4 en SprintPlus.online</a> en <a href="https://sprintplus.be/resources/sprintplus-examen-modus-sem/">Handleiding SprintPlus Examen Modus</a>.</p>
+<p>Gebaseerd op de handleidingen van SprintPlus: <a href="https://sprintplus.be/resources/snelstarters-sprintplus-4-en-sprintplus-online/" target="_blank" rel="noopener">Snelstarters SprintPlus 4 en SprintPlus.online</a> en <a href="https://sprintplus.be/resources/sprintplus-examen-modus-sem/" target="_blank" rel="noopener">Handleiding SprintPlus Examen Modus</a>.</p>
 <p>Sprint-wegwijzer voor de leerkrachten van de eerste graad. Eerste ontwerp, december 2026.</p>
 </div></footer>
 
