@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Sprint-wegwijzer</title>
 <meta name="claude:search" content="Een wegwijzer voor leerkrachten die SprintPlus.online in hun lessen en toetsen gebruiken. Bovenaan staan blauwe richtingborden met taken, zoals een tekst laten voorlezen of een toets klaarzetten. Elke taak opent korte stappen met links naar de juiste pagina van de handleiding en naar het passende instructiefilmpje. Het lijkt op een bewegwijzeringsbord of een snelstartgids.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,11 +12,11 @@
 /* VOICE everyday werkhulp voor collega's, rustig en duidelijk
    IDEA een wegwijzer in de huisstijl van Site-A / Adite: wit, petrol balk, mint voet, logo-bolletjes
    PICTURE zeven witte richtingborden met petrol rand, het eerste geel als vertrekpunt
-   COLOUR wit, marine #172f50 tekst, petrol #289aaf, mint #6ec2b7, lichtmint #cce7e1, geel en rood als accent
+   COLOUR altijd licht (ook in donkere modus), wit, marine #172f50 tekst, petrol #289aaf, mint #6ec2b7, lichtmint #cce7e1, geel en rood als accent
    TYPE Saira Semi Condensed in hoofdletters (zoals Aldo op site-a.be) + Barlow (zoals DIN 2014)
    LAYOUT logo-achtige kop, petrol balk met de vraag, borden in een raster; telefoon: alles onder elkaar */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1d31);--ink:light-dark(#172f50,#eaf4f2);--soft:light-dark(#4b5f74,#a8c7c8);--navy:#172f50;--teal:#289aaf;--mint:#6ec2b7;--pale:light-dark(#cce7e1,#16324f);--line:light-dark(#cce7e1,#244566);--red:#ea5558;--yel:#e7ad27}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0e1d31);--ink:light-dark(#172f50,#eaf4f2);--soft:light-dark(#4b5f74,#a8c7c8);--navy:#172f50;--teal:#289aaf;--mint:#6ec2b7;--pale:light-dark(#cce7e1,#16324f);--line:light-dark(#cce7e1,#244566);--red:#ea5558;--yel:#e7ad27}
+:root,:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"DIN 2014",system-ui,sans-serif;overflow-x:clip}
